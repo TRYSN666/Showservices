@@ -4,7 +4,7 @@
 
 ## 功能
 
-- 自动发现 systemd 服务、Docker 容器、独立进程和 WireGuard 接口
+- 自动发现 systemd 服务、Docker 容器、独立进程等服务
 - 按项目分组展示服务，支持查看服务详情
 - 显示 active/inactive 状态、TCP/UDP 端口、Unix socket、PID、业务路径和 unit 文件
 - 支持 Docker host 网络、容器内部监听端口和端口映射
